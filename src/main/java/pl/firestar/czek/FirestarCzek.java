@@ -224,14 +224,10 @@ public final class FirestarCzek extends JavaPlugin implements Listener, TabExecu
 
         ItemStack czek = new ItemStack(Material.PAPER, 1);
         ItemMeta meta = czek.getItemMeta();
-        meta.setDisplayName(kolor("&a&l\u2726 CZEK BANKOWY &8\u2726 &f&l$" + kwota));
+        meta.setDisplayName(kolor("&fCzek na &a$" + kwota));
         meta.setLore(List.of(
-                kolor("&8FIRESTAR.PL Bank"),
-                "",
-                kolor("&7Wartosc: &a$" + kwota),
-                kolor("&7Wystawil: &f" + gracz.getName()),
-                "",
-                kolor("&e\u27a4 Kliknij PPM, aby zrealizowac")
+                kolor("&7Wystawil: " + gracz.getName()),
+                kolor("&7Kliknij PPM, aby zrealizowac")
         ));
         meta.getPersistentDataContainer().set(klucz, PersistentDataType.STRING, id);
         czek.setItemMeta(meta);
